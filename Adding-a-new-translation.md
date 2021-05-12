@@ -39,7 +39,7 @@ Following options are supported:
 * `FontAssetBundle`: (Optional) Filename to the Unity asset bundle file that contains the font files. See details in below.
 * `FontFallbacks`: (Optional) Mapping of the font to patch and its replacements. Each replacement must be present in the asset bundle file.
 * `OptionalFeatures`: (Optional) List of comma-separated features required for the translation. This option is usually implemented as needed on per-language basis.
-  * `OverrideFontScalingAsFallbackOnes`: If enabled, the font face adjustment feature. See details below.
+  * `OverrideFontScalingAsFallbackOnes`: If enabled, apply the font scaling adjustment. See details below.
   * `KoreanWordWrapping`: For Korean language. Apply `<nobr>` wrapping on every single Korean word to properly implement line breaking.
 
 We recommend to use the filename convention in "[langcode].csv" and "[langcode]assetbundle" for consistency.
@@ -79,7 +79,7 @@ These are only rough steps. It requires Unity to create an AssetBundle file.
 5. Link the fonts properly in `languages.json` file.
 6. Run the game and see if your fonts are properly applied for non-English texts. If there are line spacing / glyph size problems, try enable `OverrideFontScalingAsFallbackOnes` feature as a workaround.
 
-Note: The way how font patching works is to dynamically register your fonts as a "fallback fonts" of the base fonts respectively, i.e. as a replacement when a glyph is missing on the base fonts. Unfortunately the text engine used in Monster Train does not align the text very well if there are significant differences between the base font and the fallback one in terms of font face information (e.g., line height, descending line). The `OverrideFontScalingAsFallbackOnes` feature *tries* to bring those information from the fallback font (yours) to the base one (game) so that it aligns well based on your fonts. Use it only if necessary. In general, if your language barely uses Latin characters then you might want to turn it on. Otherwise you wouldn't want to.
+Note: The way how font patching works is to dynamically register your fonts as a "fallback fonts" of the base fonts respectively, i.e. as a replacement when a glyph is missing on the base fonts. Unfortunately the text engine used in Monster Train does not align a text very well if there are significant differences between the base font and the fallback one in terms of font face information (e.g., line height, descending line). The `OverrideFontScalingAsFallbackOnes` feature *tries* to bring those information from the fallback font (yours) to the base one (game) so that it aligns well on your fonts. Use it only if necessary. In general, if your language barely uses Latin characters then you might want to turn it on. Otherwise you wouldn't want to.
 
 ---
 
