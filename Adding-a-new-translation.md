@@ -38,7 +38,7 @@ Following options are supported:
 * `Texts`: Filename to the CSV file that contains the text translation.
 * `FontAssetBundle`: (Optional) Filename to the Unity asset bundle file that contains the font files. See details in below.
 * `FontFallbacks`: (Optional) Mapping of the font to patch and its replacements. Each replacement must be present in the asset bundle file.
-* `OptionalFeatures`: (Optional) List of comma-separated features required for the translation. This option is usually implemented per-language basis as needed.
+* `OptionalFeatures`: (Optional) List of comma-separated features required for the translation. This option is usually implemented as needed on per-language basis.
   * `OverrideFontScalingAsFallbackOnes`: If enabled, the font face adjustment feature. See details below.
   * `KoreanWordWrapping`: For Korean language. Apply `<nobr>` wrapping on every single Korean word to properly implement line breaking.
 
