@@ -28,7 +28,7 @@ This JSON file lists available languages. Each entry in the root directory repre
             "Roboto-Black SDF": "NotoSansKR-Black SDF",
             "Journal SDF": "NanumBrushScript-Regular SDF"
         },
-        "FontAdjustFaceInfo": true
+        "OptionalFeatures": "OverrideFontScalingAsFallbackOnes, KoreanWordWrapping"
     },
     // ...
 }
@@ -38,7 +38,9 @@ Following options are supported:
 * `Texts`: Filename to the CSV file that contains the text translation.
 * `FontAssetBundle`: (Optional) Filename to the Unity asset bundle file that contains the font files. See details in below.
 * `FontFallbacks`: (Optional) Mapping of the font to patch and its replacements. Each replacement must be present in the asset bundle file.
-* `FontAdjustFaceInfo`: (Optional) If enabled, the font face adjustment feature. See details below.
+* `OptionalFeatures`: (Optional) List of comma-separated features required for the translation. This option is usually implemented per-language basis as needed.
+  * `OverrideFontScalingAsFallbackOnes`: If enabled, the font face adjustment feature. See details below.
+  * `KoreanWordWrapping`: For Korean language. Apply `<nobr>` wrapping on every single Korean word to properly implement line breaking.
 
 We recommend to use the filename convention in "[langcode].csv" and "[langcode]assetbundle" for consistency.
 
@@ -75,9 +77,9 @@ These are only rough steps. It requires Unity to create an AssetBundle file.
 3. Follow the [TextMesh Pro: Font Asset Creation](https://learn.unity.com/tutorial/textmesh-pro-font-asset-creation) tutorial to create SDF fonts from your fonts.
 4. Follow the [Introduction to Asset Bundles](https://learn.unity.com/tutorial/introduction-to-asset-bundles) tutorial to create an AssetBundle file that contains your font.
 5. Link the fonts properly in `languages.json` file.
-6. Run the game and see if your fonts are properly applied for non-English texts. If there are line spacing / glyph size problems, try enable `FontAdjustFaceInfo` option as workaround.
+6. Run the game and see if your fonts are properly applied for non-English texts. If there are line spacing / glyph size problems, try enable `OverrideFontScalingAsFallbackOnes` feature as a workaround.
 
-Note: The way how font patching works is to dynamically register your fonts as a "fallback fonts" of the base fonts respectively, i.e. as a replacement when a glyph is missing on the base fonts. Unfortunately the text engine used in Monster Train does not align the text very well if there are significant differences between the base font and the fallback one in terms of font face information (e.g., line height, descending line). The `FontAdjustFaceInfo` feature *tries* to bring those information from the fallback font (yours) to the base one (game) so that it aligns well based on your fonts. Use it only if necessary. Generally, if your language barely uses Latin characters then you might want to turn it on.
+Note: The way how font patching works is to dynamically register your fonts as a "fallback fonts" of the base fonts respectively, i.e. as a replacement when a glyph is missing on the base fonts. Unfortunately the text engine used in Monster Train does not align the text very well if there are significant differences between the base font and the fallback one in terms of font face information (e.g., line height, descending line). The `OverrideFontScalingAsFallbackOnes` feature *tries* to bring those information from the fallback font (yours) to the base one (game) so that it aligns well based on your fonts. Use it only if necessary. In general, if your language barely uses Latin characters then you might want to turn it on. Otherwise you wouldn't want to.
 
 ---
 
