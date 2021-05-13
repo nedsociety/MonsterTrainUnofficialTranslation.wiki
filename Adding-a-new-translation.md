@@ -73,7 +73,7 @@ The `en.csv` file hosted in this repository follows all of the conventions above
 These are only rough steps. It requires Unity to create an AssetBundle file.
 
 1. Find the fonts you want to use as replacements. **The font must be publicly usable by this project.** [Google Fonts](https://fonts.google.com/) is probably one of the easiest way to grab them.
-2. Install Unity. For the game build #12731 the recommended version is 4.4 as the game is built around it.
+2. Install Unity. For the game build #12731 the recommended version is 2019.4.4 as the game is built around it.
 3. Follow the [TextMesh Pro: Font Asset Creation](https://learn.unity.com/tutorial/textmesh-pro-font-asset-creation) tutorial to create SDF fonts from your fonts.
 4. Follow the [Introduction to Asset Bundles](https://learn.unity.com/tutorial/introduction-to-asset-bundles) tutorial to create an AssetBundle file that contains your font.
 5. Link the fonts properly in `languages.json` file.
