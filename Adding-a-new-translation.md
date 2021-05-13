@@ -85,4 +85,4 @@ Note: The way how font patching works is to dynamically register your fonts as a
 
 ### Properly attributing your work (LICENSE.Translation.[langname].md, AUTHORS.Translation.[langname].md)
 
-Please include these files to your commit properly. The licensing text must include not only your translated texts, but any other things like fonts.
+Please include these files to your commit properly. The licensing text must include not only for your translated texts, but for any other things like fonts.
