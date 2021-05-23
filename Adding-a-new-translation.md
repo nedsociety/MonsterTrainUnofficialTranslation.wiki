@@ -56,8 +56,8 @@ The strict requirements for this file is:
 
 * It must use a common CSV dialect, aka Excel variant, which is supported by various CSV libraries.
 * It must have a header line.
-* It must have a column named "source" that matches to the string key of the game.
-* It must have a column named "target" which is a translation.
+* It must have a column named "source", which contains string IDs.
+* It must have a column named "target", which contains translations.
 
 In addition to this, we recommend to follow these guidelines for the sake of compatibility with Weblate:
 
