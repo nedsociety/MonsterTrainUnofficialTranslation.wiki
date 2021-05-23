@@ -50,7 +50,7 @@ We recommend to use the filename convention in "[langcode].csv" and "[langcode]a
 
 This is a CSV file that contains all strings for a language.
 
-We recommend [Weblate](https://weblate.org/) to create this file. Unfortunately we do not host a centralized crowdsourcing translation site for now - after all, it costs hosting price and maintenance efforts - so our recommendation is to use a [self-hosted Weblate docker instance](https://docs.weblate.org/en/latest/admin/install/docker.html) to start crowdsourcing your translation. Just specifying your forked repository as a Git source should be enough for Weblate to grab the strings and to begin your translation.
+We recommend [Weblate](https://weblate.org/) to create this file. Unfortunately we do not host a centralized crowdsourcing translation site for now - after all it costs hosting price and maintenance efforts - so our recommendation is to use a [self-hosted Weblate docker instance](https://docs.weblate.org/en/latest/admin/install/docker.html) to start crowdsourcing your translation. Just specifying your forked repository as a Git source should be enough for Weblate to grab the strings and to begin your translation.
 
 The strict requirements for this file is:
 
